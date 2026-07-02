@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 1. Given a non‑negative integer n, compute the sum of its decimal digits using numeric operations and loops only. 
+        // Example: 
+        // Input: n = 4729 
+        // Output: 22
+
+        // let n = 4729
+        // let sum = 0
+        // for(let a = n;a>0;a=Math.floor(a/10)){
+        //     let rem = a%10
+        //     sum = sum+rem
+        // }
+        // console.log(sum);
+
+        // 2. Given a positive integer n, count how many positive integers divide n exactly (i.e., number of divisors) using loops and numeric checks. 
+        // Example: 
+        // Input: n = 36 
+        // Output: 9 
+        // let n=36
+        // let count = 0
+        // for(i=1;i<=n;i++){
+        //     if(n%i==0){
+
+        //         count++
+        //     }
+        // }
+        // console.log(count);
+
+        // 3. Determine whether a non‑negative integer n is a palindrome in decimal form using only numeric operations and loops (no string conversion). 
+        // Note: palindrome means reversing the given number is also the same as the given number.
+        // Example: 
+        // Input: n = 1221 
+        // Output: true 
+
+        // let n = 1221
+        // let rev = 0
+        // for(let a = n;a>0;a=Math.floor(a/10)){
+        //     let rem = a%10
+        //     rev = rev*10+rem
+
+        // }
+        // console.log(rev);
+        // if(rev == n){
+        //     console.log(`true`);
+
+        // }
+        // else{
+        //     console.log(`false`);
+
+        // }
+
+        // 4. Compute the nth Fibonacci number (0‑indexed: F(0)=0, F(1)=1) using an iterative loop and numeric variables only. [Indexed : 0,1]
+        // Fibonacci  : sum of previous two numbers is the current number: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 
+        // Example: 
+        // Input: n = 10 
+        // Output: 55 
+
+        // let n = 10;
+        // let a = 0;
+        // let b = 1;
+        // if(n==0){
+        //     console.log(a);   
+        // }
+        // else if(n==1){
+        //     console.log(b);
+        // }
+        // else{ 
+        //     for (let i = 2; i <= n; i++) {
+        //         let temp = a;
+        //         a = b;
+        //         b = temp + b;
+        //     }
+        //     console.log(b);
+        // }
+
+        // 5. Given positive integers N and k, compute the sum of all positive multiples of k that are ≤ N using loops and arithmetic only. 
+        // Example: 
+        // Input: N = 20, k = 3 
+        // Output: 63 (3 + 6 + 9 + 12 + 15 + 18 = 63) 
+
+        // let n = 20
+        // let k = 3
+        // let sum = 0
+        // for(i=1;i<=n;i++){
+        //     if(i%k == 0){
+        //         sum = sum + i     
+        //     }
+        // }
+        // console.log(sum);
+
+        // 6. Given an array arr containing numbers and/or strings, return a new array that contains each element from arr only once, keeping the first occurrence and preserving original order. 
+        // Example: 
+        // Input: arr = [2, "a", 2, "b", "a", 3] 
+        // Output: [2, "a", "b", 3] 
+
+        // let arr = [2, "a", 2, "b", "a", 3];
+        // let result = [];
+
+        // for (let i = 0; i < arr.length; i++) {
+        //     let found = false;
+
+        //     for (let j = 0; j < result.length; j++) {
+        //         if (arr[i] == result[j]) {
+        //             found = true;
+        //             break;
+        //         }
+        //     }
+
+        //     if (!found) {
+        //     result.push(arr[i]);
+        //     }
+        // }
+
+        // console.log(result);
+
+        // 7. Rotate the array arr to the right by k positions (elements shifted right; wrap around). Perform the rotation in-place if possible. 
+        // Example: 
+        // Input: arr = [1, 2, 3, 4, 5], k = 2 
+        // Output: [4, 5, 1, 2, 3] 
+
+        // let arr = [1,2,3,4,5]
+        // let k = 2
+        // let res = []
+
+        // for(i=0;i<arr.length;i++){
+        //     res[(i+k)%arr.length] = arr[i]
+        // }
+        // console.log(res);
+
+        // let arr1 = [1,2,3,4,5]
+        // let p = 2
+
+        // for(i = 0;i<p;i++){
+        //     let last = arr1.pop()
+        //     arr1.unshift(last)
+        // }
+        // console.log(arr1);
+
+        // 8. Given a mixed array arr containing numbers and strings, rearrange arr so that all numbers come before all strings, while preserving the relative order among numbers and among strings (stable partition). Do this using only arrays, loops, and primitive variables. 
+        // Example: 
+        // Input: arr = ["x", 3, "y", 1, 2, "z"] 
+        // Output: [3, 1, 2, "x", "y", "z"]
+
+        // let arr = ["x", 3, "y", 1, 2, "z"]
+        // let arr1  = []
+        // let arr2 = []
+        // for(i = 0;i<arr.length;i++){
+        //     if(typeof(arr[i])=="number"){
+        //         arr1.push(arr[i])
+
+        //     }
+        //     else{
+        //         arr2.push(arr[i])
+        //     }
+
+        // }
+        // console.log(arr1.concat(arr2));
+
+        // 9. Given an array of numbers arr, move all 0 values to the end of the array while preserving the relative order of nonzero elements. 
+        // Example: 
+        // Input: arr = [0, 1, 0, 3, 12] 
+        // Output: [1, 3, 12, 0, 0] 
+
+        // let arr = [0, 1, 0, 3, 12] 
+        // let arr1 = []
+        // let arr2 = []
+        // for(i = 0;i<arr.length;i++){
+        //    if(arr[i] !=0){
+        //     arr1.push(arr[i])
+        //    }
+        //    else{
+        //     arr2.push(arr[i])
+        //    }
+
+        // }
+        // console.log(arr1.concat(arr2));
+
+        // 10. Given two arrays A and B that are each sorted in nondecreasing order and contain numbers and/or strings (both arrays use the same comparable type), produce a single sorted array containing all elements from A and B. Preserve duplicates. 
+        // Example (numbers): 
+        // Input: A = [1, 3, 5], B = [2, 4, 6] 
+        // Output: [1, 2, 3, 4, 5, 6] 
+        // Example (strings): 
+        // Input: A = ["a", "c"], B = ["b", "d"] 
+        // Output: ["a", "b", "c", "d"]
+
+
+
+
+
+        let A = [1, 3, 5];
+        let B = [2, 4, 6];
+
+        let result = [];
+
+        let i = 0;
+        let j = 0;
+
+        while (i < A.length && j < B.length) {
+            if (A[i] <= B[j]) {
+                result.push(A[i]);
+                i++;
+            } else {
+                result.push(B[j]);
+                j++;
+            }
+        }
+        while (i < A.length) {
+            result.push(A[i]);
+            i++;
+        }
+
+        while (j < B.length) {
+            result.push(B[j]);
+            j++;
+        }
+
+        console.log(result);
+
+       
+
+
+
+
+
+
+
+        // let arr = [2,35,6,97,350,270,9654,20]
+
+        // let output = []
+        // let digit = 10 
+        // let i = 0
+        // while(arr.length!=output.length){
+        //         if(arr[i]<digit && arr[i]>digit/10){
+        //                 output.push(arr[i])
+        //         }
+        //         if(i< arr.length){
+        //                 i++
+        //         }
+        //         else{
+        //                 i=0
+        //                 digit = digit*10
+        //         }
+        // }
+        // console.log(output);
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
